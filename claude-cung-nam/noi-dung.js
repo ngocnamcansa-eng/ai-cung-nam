@@ -83,11 +83,11 @@ BAI.push({
       { k: "luu", nhan: "Số liệu minh họa", t: "Đây là ví dụ giả định để thấy sự khác nhau, không phải số liệu của công ty nào." },
       { k: "doc", t: "Bản đầu không có câu nào sai, nhưng đọc xong không ai biết phải làm gì, vì chẳng có con số nào. Bản sau có số, có kết luận, có việc đề xuất. Nó tốt lên nhờ người góp ý hiểu nghề: biết mùa Tết khách đặt sớm, biết món nào giảm ba tháng liền thì nên bán kèm theo bộ. Những chuyện đó AI không tự biết." } ] },
 
-    { slide: "S07", de: "Cùng một trang web, [[chưa đẹp và đẹp]]", khoi: [
+    { slide: "S07", de: "Hai trang web, [[chưa đẹp và đẹp]]", khoi: [
       { k: "anhdoi",
-        trai: { src: "../anh-truoc-sau/landing-truoc.png", nhan: "Chưa đẹp", alt: "Trang giới thiệu nền tím hồng, chữ đổi màu, ba nút ba màu, nhiều biểu tượng cảm xúc", t: "Nền tím, ba nút ba màu, chỗ nào cũng có biểu tượng. Đặt tên ai vào cũng được." },
-        phai: { src: "../anh-truoc-sau/landing-sau.png", nhan: "Đẹp", alt: "Trang giới thiệu của Nguyễn Ngọc Nam: nền xanh lá đậm, ảnh chân dung trong giọt tinh dầu màu vàng, một nút chính", t: "Cùng nội dung. Hai màu xuyên suốt, một nút chính, ảnh nằm trong giọt tinh dầu nên biết ngay làm nghề gì." } },
-      { k: "doc", t: "Bản đẹp là trang giới thiệu của Nam. Bản chưa đẹp được dựng lại từ cùng nội dung để so sánh. Claude làm được cả hai, khác nhau ở chỗ người giao việc biết thế nào là đẹp và nói rõ mình muốn gì." } ] },
+        trai: { src: "../anh-truoc-sau/web-chua-dep.png", nhan: "Chưa đẹp", alt: "Trang giới thiệu cá nhân của Nam: nền xanh đậm, chữ rất to, ảnh chân dung trong giọt dầu màu vàng", t: "Trang giới thiệu của Nam, làm trước. Đủ thông tin, nhưng khối màu to, chữ to, nhìn còn thô." },
+        phai: { src: "../anh-truoc-sau/web-dep.png", nhan: "Đẹp", alt: "Trang chủ AI cùng Nam: nền sáng, tiêu đề lớn có vệt xanh, một nút chính, hình minh họa ba biên bản họp", t: "Trang AI cùng Nam. Chữ có lớn có nhỏ rõ ràng, một màu xuyên suốt, một nút chính, hình minh họa đúng việc." } },
+      { k: "doc", t: "Cả hai trang đều do Nam làm với Claude. Khác nhau ở chỗ lần sau có mẫu để theo, và người giao việc biết mình muốn gì." } ] },
 
     { slide: "S08", de: "Kỹ năng 3: [[thử và cải thiện nhanh]]", khoi: [
       { k: "sodo", ten: "vong", nut: ["Làm nháp", "Xem", "Sửa"], giua: "Vòng càng nhanh, kết quả tốt đến càng sớm", chu: [
