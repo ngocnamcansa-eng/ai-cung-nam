@@ -809,7 +809,7 @@ BAI.push({
 /* ===================== PHẦN 7. GHÉP LẠI ===================== */
 BAI.push({
   ma: "L19", phan: 7, ten: "Khi mọi thứ ghép lại: hệ điều hành AI và bộ não thứ hai", ngan: "Hệ điều hành AI", nhan: "Ghép lại", phut: 13, video: "1:53:17",
-  mota: "Năm mảnh đã học ghép thành một hệ thống, rồi cách tự dựng bộ não thứ hai và Zalo bot ở nhà.",
+  mota: "Năm mảnh đã học ghép thành một hệ thống, cách tự dựng bộ não thứ hai và Zalo bot ở nhà, rồi ý tưởng dùng AI cho từng phòng.",
   trang: [
     { slide: "S73", de: "[[Hệ điều hành AI]]", khoi: [
       { k: "sodo", ten: "ghep", manh: [
@@ -878,7 +878,23 @@ BAI.push({
         "Nhờ người quen nhắn thử. Bot đang chạy thử, chỉ hiện câu định trả lời, chưa gửi.",
         "Ổn rồi mới cho trả lời thật với 1 đến 2 người quen. Câu nào chưa đúng thì bảo Claude sửa." ] },
       { k: "luu", nhan: "Tải file cài", t: "Mở [thư mục Google Drive của lớp](https://drive.google.com/drive/folders/1novZY9Y9WtnT9USokV5yvUR3whrpX-4R), tải file `Zalo-Bot-Co-Ban.zip`." },
-      { k: "bt", ds: ["BT19.2"], san: false } ] }
+      { k: "bt", ds: ["BT19.2"], san: false } ] },
+
+    { slide: "S80", de: "Ý tưởng: bắt đầu từ [[việc đơn giản nhất]]", khoi: [
+      { k: "chot", t: "Phòng nào cũng dùng được: một **trợ lý việc hằng ngày**, tự báo việc cần làm, deadline và cuộc họp." },
+      { k: "bang", dau: ["Phòng", "AI làm được gì"], hang: [
+        ["**Sale, Marketing**", "Bot đã huấn luyện trực Zalo, Facebook, fanpage: chăm sóc khách, hỗ trợ sale chốt đơn. Gom báo cáo hằng tuần."],
+        ["**Kế toán**", "Tự động lấy hóa đơn, hỗ trợ thống kê, báo cáo, đối chiếu số liệu giữa hai nguồn."],
+        ["**Nhân sự**", "Xây dựng biểu mẫu, quy trình, soạn bài truyền thông, hỏi đáp quy định nội bộ."] ] },
+      { k: "doc", t: "Trợ lý việc hằng ngày làm giống bản tin buổi sáng ở [bài 15](#/L15)." } ] },
+
+    { slide: "S81", de: "Ý tưởng: phòng kỹ thuật và [[ban giám đốc]]", khoi: [
+      { k: "bang", dau: ["Phòng", "AI làm được gì"], hang: [
+        ["**Nghiên cứu, Chất lượng**", "Tìm, tổng hợp, tóm tắt thông tin. Tạo phiếu kiểm nghiệm từ kết quả thí nghiệm, soạn tiêu chuẩn, tài liệu kỹ thuật. Trình bày số liệu trực quan."],
+        ["**Sản xuất**", "Kho dữ liệu về quy trình, cần là hỏi được. Tự động lên lịch, theo dõi checklist công việc."],
+        ["**Kế hoạch**", "Hỗ trợ lập kế hoạch, tổng hợp thông tin, cảnh báo việc sắp trễ."],
+        ["**Ban giám đốc**", "Trợ lý AI nhắc lịch trình, cuộc hẹn, gọn báo cáo các phòng thành một trang, gom số liệu để đánh giá hiệu suất, cảnh báo vấn đề, lỗ hổng."] ] },
+      { k: "chot", t: "AI gom số liệu và cảnh báo, **người quyết định**. Chọn một việc nhỏ, chạy tốt rồi mới làm việc tiếp theo." } ] }
   ]
 });
 
