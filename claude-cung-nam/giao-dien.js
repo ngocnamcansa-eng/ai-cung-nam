@@ -87,7 +87,7 @@
   /* ---------- Trang mở đầu ---------- */
   function trangDau() {
     var tiep = BAI.filter(function (b) { return !daHoc[b.ma]; })[0] || BAI[0], batDau = tiep === BAI[0];
-    var h = '<div class="dau-khoa"><section class="mo-dau"><div><p class="nho">Khóa học · 7 phần · 19 bài</p><h1 class="to" tabindex="-1">Claude <span class="but">cùng Nam</span></h1><p class="mo-dau-y">' + C(K.gioiThieu) + '</p><p class="mo-dau-nut"><a class="nut nut-chinh" href="#/' + tiep.ma + '">' + (batDau ? 'Bắt đầu bài 1' : 'Học tiếp bài ' + soBai(tiep)) + '</a><a class="nut nut-phu" href="#/bai-tap">Xem bài tập</a></p></div>' +
+    var h = '<div class="dau-khoa"><section class="mo-dau"><div><p class="nho">Khóa học · 7 phần · 19 bài</p><h1 class="to ten-dai" tabindex="-1">AI agent và <span class="but">bộ não thứ 2</span> ứng dụng trong doanh nghiệp</h1><p class="mo-dau-y">' + C(K.gioiThieu) + '</p><p class="mo-dau-nut"><a class="nut nut-chinh" href="#/' + tiep.ma + '">' + (batDau ? 'Bắt đầu bài 1' : 'Học tiếp bài ' + soBai(tiep)) + '</a><a class="nut nut-phu" href="#/bai-tap">Xem bài tập</a></p></div>' +
       '<div class="nen-toi mo-dau-hinh" aria-hidden="true">' + window.SODO.ve({ ten: 'vong', nut: ['Giao việc', 'Claude làm', 'Kiểm lại', 'Giữ cách tốt'], giua: 'Lần sau dùng tiếp', chu: ['', '', '', ''] }).html + '</div></section>';
     h += '<section aria-labelledby="t-lam"><h2 class="to" id="t-lam">Học xong bạn có gì</h2><div class="ba-viec">' + lap(K.lamDuoc, function (v) { return '<a href="#/' + v.bai + '"><small>' + v.nhan + ' · Bài ' + +v.bai.slice(1) + '</small><b>' + C(v.ten) + '</b><span>' + C(v.t) + '</span></a>'; }) + '</div></section>';
     h += '<section aria-labelledby="t-bai"><h2 class="to" id="t-bai">Các bài học</h2><div class="cac-phan">' + lap(K.phan, function (p) {
@@ -173,7 +173,7 @@
     san.classList.toggle('tt', tt); san.classList.toggle('nen-toi', !tt);
     san.innerHTML = '<div class="san-khung"><div class="san-trang' + (t.hinh ? ' co-hinh' : '') + '"><p class="nho">Bài ' + soBai(b) + ' · ' + C(b.nhan) + '</p><h1 class="to" tabindex="-1">' + C(t.de) + '</h1><div class="san-than"><div class="san-trong s' + ds.length + '">' + than + '</div></div>' +
       (t.hinh ? '<img class="san-hinh" src="../assets/minh-hoa/' + t.hinh.ma + '.jpg" alt="' + tach(t.hinh.alt) + '">' : '') +
-      '<p class="san-chan"><span>' + (tt ? 'Theo thầy Đoàn Anh Tuấn' : '') + '</span><span>Claude cùng Nam · Bài ' + ('0' + soBai(b)).slice(-2) + ' · ' + soTrang + '/' + b.trang.length + '</span></p></div></div><div class="san-td" aria-hidden="true">' + lap(b.trang, function (_, i) { return '<i class="' + (i < soTrang - 1 ? 'qua' : i === soTrang - 1 ? 'dang' : '') + '"></i>'; }) + '</div>' +
+      '<p class="san-chan"><span>' + (tt ? 'Theo thầy Đoàn Anh Tuấn' : '') + '</span><span>AI agent và bộ não thứ 2 · Bài ' + ('0' + soBai(b)).slice(-2) + ' · ' + soTrang + '/' + b.trang.length + '</span></p></div></div><div class="san-td" aria-hidden="true">' + lap(b.trang, function (_, i) { return '<i class="' + (i < soTrang - 1 ? 'qua' : i === soTrang - 1 ? 'dang' : '') + '"></i>'; }) + '</div>' +
       '<div class="san-nut">' + lap([['lui', 'Lùi', 'M15 5l-7 7 7 7'], ['toi', 'Tiếp', 'M9 5l7 7-7 7'], ['mucluc', 'Mục lục (Esc)', 'M4 7h16M4 12h16M4 17h10'], ['chep', 'Chép lệnh (C)', 'M9 9h10v11H9zM15 9V5H5v11h4'], ['toan', 'Toàn màn hình (F)', 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5'], ['doc', 'Chuyển sang đọc', 'M5 4h14v16H5zM9 9h6M9 13h6'], ['phim', 'Phím tắt (?)', 'M9.5 9a2.5 2.5 0 1 1 3.6 2.2c-.8.5-1.1 1-1.1 2M12 17v.1']], function (n) { return '<button type="button" data-lam="' + n[0] + '" aria-label="' + n[1] + '" title="' + n[1] + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + n[2] + '"/></svg></button>'; }) + '</div><div class="san-den" hidden></div>';
     S = { b: b, t: soTrang, buoc: 1, tong: Math.max(1, vt - 1) };
     san.hidden = false; document.documentElement.classList.add('dang-chieu');
@@ -247,7 +247,7 @@
     dongHop();
     if (ma === 'trinh-chieu' && (b = bai(p[1]))) {
       dangO = b.ma; var so = Math.min(b.trang.length, Math.max(1, +p[2] || 1)), bu = choBuoc; choBuoc = null;
-      document.title = 'Bài ' + soBai(b) + ' · ' + C.tron(b.trang[so - 1].de) + ' · Claude cùng Nam';
+      document.title = 'Bài ' + soBai(b) + ' · ' + C.tron(b.trang[so - 1].de) + ' · AI agent và bộ não thứ 2';
       veSan(b, so, bu); return;
     }
     choBuoc = null;
@@ -263,7 +263,7 @@
     if (doi || !chinh.firstElementChild) chinh.innerHTML = h;
     document.body.classList.toggle('la-dau', khoa === 'dau');
     ben.innerHTML = khoa === 'dau' ? '' : mucLuc(khoa);
-    document.title = (ten ? ten + ' · ' : '') + 'Claude cùng Nam';
+    document.title = ten ? ten + ' · AI agent và bộ não thứ 2' : 'AI agent và bộ não thứ 2 ứng dụng trong doanh nghiệp';
     if (doi) batSoDo();
     var dich = p[1] && $('#trang-' + p[1], chinh), muc = dich ? $('h2', dich) : $('h1', chinh);
     if (cheTruoc || dich) muc.focus({ preventScroll: true });

@@ -21,7 +21,7 @@
    ==================================================================== */
 
 window.KHOA = {
-  ten: "Claude cùng Nam",
+  ten: "AI agent và bộ não thứ 2 ứng dụng trong doanh nghiệp",
   gioiThieu: "Khóa học cho người đi làm, không cần biết lập trình. Bạn học cách giao việc cho Claude ngay trên máy mình, kiểm lại kết quả, rồi giữ cách làm tốt để lần sau dùng tiếp.",
   lamDuoc: [
     { nhan: "Việc 1", ten: "File quy trình thành bài thuyết trình", t: "Claude làm bản đầu, bạn góp ý. Ưng rồi thì lưu thành skill cho những file sau.", bai: "L08" },
@@ -845,7 +845,7 @@ BAI.push({
         "Bỏ 3 đến 5 tài liệu hay dùng vào `raw/`, rồi nói “Ingest đi”.",
         "Hỏi thử một câu về tài liệu vừa nạp, mở bản gốc ra đối chiếu.",
         "Muốn nhìn các trang nối với nhau thì bảo Claude cài Obsidian." ] },
-      { k: "luu", nhan: "Bộ não mẫu", t: "Link anh Nam gửi trong lớp." },
+      { k: "luu", nhan: "Tải bộ não mẫu", t: "Mở [thư mục Google Drive của lớp](https://drive.google.com/drive/folders/1novZY9Y9WtnT9USokV5yvUR3whrpX-4R), tải file `Bo_nao_thu_2.zip`." },
       { k: "doc", t: "“Ingest đi” nghĩa là bảo Claude đọc tài liệu mới trong `raw/` rồi sắp xếp vào `wiki/`. Chỉ bỏ file vào mà không nói câu này thì nó chưa đọc." },
       { k: "bt", ds: ["BT19.1"], san: false } ] },
 
@@ -877,7 +877,7 @@ BAI.push({
         "Mở `chay-bot.cmd`, dùng điện thoại quét mã QR.",
         "Nhờ người quen nhắn thử. Bot đang chạy thử, chỉ hiện câu định trả lời, chưa gửi.",
         "Ổn rồi mới cho trả lời thật với 1 đến 2 người quen. Câu nào chưa đúng thì bảo Claude sửa." ] },
-      { k: "luu", nhan: "File cài", t: "Link anh Nam gửi trong lớp." },
+      { k: "luu", nhan: "Tải file cài", t: "Mở [thư mục Google Drive của lớp](https://drive.google.com/drive/folders/1novZY9Y9WtnT9USokV5yvUR3whrpX-4R), tải file `Zalo-Bot-Co-Ban.zip`." },
       { k: "bt", ds: ["BT19.2"], san: false } ] }
   ]
 });
@@ -1044,8 +1044,8 @@ window.BAI_TAP = [
   { ma: "BT8.3", bai: "L08", noi: "nha", kieu: "Thử ngay", ten: "Lưu cách làm thành skill", t: "Làm ngay trong phiên vừa rồi. Sau đó mở phiên mới, đưa một file khác, gọi skill và so hai kết quả.", lenh: ["BT8.3"] },
   { ma: "BT15.1N", hien: "BT15.1", bai: "L15", noi: "nha", kieu: "Làm tiếp", ten: "Góp ý bản tin, rồi hẹn giờ", t: "Góp ý đến khi ưng. Rồi hẹn cho nó tự chạy mỗi sáng: nói một câu (P19), hoặc tự tạo trong Routines và dán P28.", lenh: ["P19", "P28"], ket: ["Lịch chạy bị treo thì mở phiên đó ở thanh bên, trả lời câu xin quyền."] },
   { ma: "BT17.1", bai: "L17", noi: "nha", kieu: "Làm tiếp", ten: "Sửa trang web đến khi ưng", t: "Nhìn trang rồi nói điều muốn đổi, mỗi lần một thay đổi. Có trang nào mình thích thì chụp màn hình, dán kèm lời nhắn thứ hai. Sửa xong thì cập nhật trang trên mạng bằng lời nhắn thứ ba.", lenh: ["W5a", "W5b", "W5c"] },
-  { ma: "BT19.1", bai: "L19", noi: "nha", kieu: "Trong tuần đầu", ten: "Dựng bộ não thứ hai", t: "Làm xong sáu bước ở phần [Tự dựng bộ não](#/L19/3). Bộ não mẫu: link anh Nam gửi trong lớp." },
-  { ma: "BT19.2", bai: "L19", noi: "nha", kieu: "Không bắt buộc", ten: "Cài Zalo bot cơ bản", t: "Cài theo năm bước ở phần [Tự cài Zalo bot](#/L19/6), chạy thử với một người quen. File cài: link anh Nam gửi trong lớp. Nhớ dùng số Zalo phụ." }
+  { ma: "BT19.1", bai: "L19", noi: "nha", kieu: "Trong tuần đầu", ten: "Dựng bộ não thứ hai", t: "Làm xong sáu bước ở phần [Tự dựng bộ não](#/L19/3). Bộ não mẫu: file `Bo_nao_thu_2.zip` trong [thư mục Drive của lớp](https://drive.google.com/drive/folders/1novZY9Y9WtnT9USokV5yvUR3whrpX-4R)." },
+  { ma: "BT19.2", bai: "L19", noi: "nha", kieu: "Không bắt buộc", ten: "Cài Zalo bot cơ bản", t: "Cài theo năm bước ở phần [Tự cài Zalo bot](#/L19/6), chạy thử với một người quen. File cài: `Zalo-Bot-Co-Ban.zip` trong [thư mục Drive của lớp](https://drive.google.com/drive/folders/1novZY9Y9WtnT9USokV5yvUR3whrpX-4R). Nhớ dùng số Zalo phụ." }
 ];
 
 /* ====================================================================
