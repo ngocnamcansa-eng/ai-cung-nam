@@ -85,9 +85,9 @@ BAI.push({
 
     { slide: "S07", de: "Cùng một trang web, [[chưa đẹp và đẹp]]", khoi: [
       { k: "anhdoi",
-        trai: { src: "../anh-truoc-sau/truoc.png", nhan: "Bản đầu", alt: "Bản nháp đầu của trang AI cùng Nam: chữ mặc định, nền trắng, mọi thứ xếp một cột", t: "Đủ nội dung, nhưng chữ mặc định, mọi phần nặng như nhau, không biết nhìn vào đâu trước." },
-        phai: { src: "../anh-truoc-sau/sau.png", nhan: "Sau khi góp ý", alt: "Trang AI cùng Nam sau khi góp ý: nền xanh nhạt, tiêu đề lớn, một nút chính, hình minh họa ba biên bản họp", t: "Cùng nội dung. Có một câu lớn để đọc trước, một nút chính để bấm, một màu xuyên suốt." } },
-      { k: "doc", t: "Hai hình này là chính trang chủ AI cùng Nam. Claude không giỏi lên giữa hai lần, chỉ là lần sau người giao việc nói rõ mình muốn gì: nhấn vào đâu, màu nào, bỏ bớt gì." } ] },
+        trai: { src: "../anh-truoc-sau/landing-truoc.png", nhan: "Chưa đẹp", alt: "Trang giới thiệu nền tím hồng, chữ đổi màu, ba nút ba màu, nhiều biểu tượng cảm xúc", t: "Nền tím, ba nút ba màu, chỗ nào cũng có biểu tượng. Đặt tên ai vào cũng được." },
+        phai: { src: "../anh-truoc-sau/landing-sau.png", nhan: "Đẹp", alt: "Trang giới thiệu của Nguyễn Ngọc Nam: nền xanh lá đậm, ảnh chân dung trong giọt tinh dầu màu vàng, một nút chính", t: "Cùng nội dung. Hai màu xuyên suốt, một nút chính, ảnh nằm trong giọt tinh dầu nên biết ngay làm nghề gì." } },
+      { k: "doc", t: "Bản đẹp là trang giới thiệu của Nam. Bản chưa đẹp được dựng lại từ cùng nội dung để so sánh. Claude làm được cả hai, khác nhau ở chỗ người giao việc biết thế nào là đẹp và nói rõ mình muốn gì." } ] },
 
     { slide: "S08", de: "Kỹ năng 3: [[thử và cải thiện nhanh]]", khoi: [
       { k: "sodo", ten: "vong", nut: ["Làm nháp", "Xem", "Sửa"], giua: "Vòng càng nhanh, kết quả tốt đến càng sớm", chu: [
